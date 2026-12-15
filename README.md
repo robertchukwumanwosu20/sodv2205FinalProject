@@ -1,36 +1,22 @@
 # BiteFinder
-
 Robert Chukwuma-Nwosu
 
-## Project overview
+React Native app for finding restaurants by city and food type using the Yelp Places API. Includes Search, Results and Details screens. No database is used.
 
-BiteFinder is a planned React Native app for finding restaurants by city and food type. Users will browse matching restaurants and open a result to view its available details.
+## Setup
+Requires Node.js, Expo Go or a compatible simulator, and a Yelp API key.
 
-## Screens
+1. In `server`, run `npm install`, copy `.env.example` to `.env`, and set `YELP_API_KEY`. Run `npm start`.
+2. In the project root, run `npm install` and `npx expo install --fix`.
+3. Copy `.env.example` to `.env` and replace `YOUR_COMPUTER_IP` with your computer's LAN IP. Keep the phone and computer on the same network.
+4. Run `npx expo start` and open the app on a compatible device or simulator.
 
-1. Home and Search: enter a city and food type.
-2. Restaurant Results: browse a list of matching restaurants.
-3. Restaurant Details: view photos, ratings, address, phone number and a link to Yelp when available.
+## Phase 1
+- [Proposal](BiteFinder_Proposal.pdf)
+- [Wireframes](BiteFinder_Wireframes.pdf)
 
-## API and implementation
+## API
+- `GET /api/restaurants?city=Calgary&food=pizza`
+- `GET /api/restaurants/:id`
 
-The app will use the Yelp Places API Business Search and Business Details endpoints. I will test the requests in Postman before connecting them to the screens.
-
-The planned tools are Expo SDK 58, JavaScript, Axios with async/await, React Navigation, React Hooks, FlatList, Flexbox and Expo vector icons. Reusable components will handle the search form, restaurant cards, photos and request messages. A small Express server will keep the private Yelp API key outside the mobile app and GitHub.
-
-Restaurant data will come from live requests. The app will not use a local restaurant dataset or database.
-
-## Phase 1 files
-
-- [Project proposal](BiteFinder_Proposal.pdf)
-- [Three screen wireframes](BiteFinder_Wireframes.pdf)
-
-Phase 1 contains the project plan and wireframes. There is no app to install yet. Setup instructions will be added during implementation.
-
-## Responsibilities and testing
-
-I am working alone and will handle planning, development, testing and documentation. Testing will cover API requests in Postman, blank inputs, result selection, back navigation, missing data, request failures and different screen sizes.
-
-## Repository
-
-https://github.com/robertchukwumanwosu20/sodv2205FinalProject
+The Yelp key stays on the Express server. Do not commit `.env` files.

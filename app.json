@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "BiteFinder",
+    "slug": "bitefinder",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
